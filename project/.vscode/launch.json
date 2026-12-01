@@ -5,7 +5,7 @@
             "name": "Отладка (gdb)",
             "type": "cppdbg",
             "request": "launch",
-            "program": "${workspaceFolder}/build/Zodiac.exe",
+            "program": "${workspaceFolder}/build/Station.exe",
             "cwd": "${workspaceFolder}",
             "MIMode": "gdb",
             "miDebuggerPath": "gdb.exe",
